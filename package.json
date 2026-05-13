@@ -1,0 +1,18 @@
+{
+  "name": "edubot-azure",
+  "version": "1.0.0",
+  "description": "Bot de suporte universitário com Azure Bot Service",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "botbuilder": "^4.21.0",
+    "dotenv": "^16.0.3",
+    "restify": "^11.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

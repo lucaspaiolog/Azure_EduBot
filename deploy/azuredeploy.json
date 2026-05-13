@@ -1,0 +1,16 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentTemplate.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "botName": {
+      "type": "string",
+      "defaultValue": "edubot-universitario",
+      "metadata": { "description": "Nome do bot (deve ser único globalmente)" }
+    },
+    "location": {
+      "type": "string",
+      "defaultValue": "brazilsouth",
+      "metadata": { "description": "Região Azure (brazilsouth = São Paulo)" }
+    }
+  }
+}
